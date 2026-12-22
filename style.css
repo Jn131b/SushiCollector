@@ -54,3 +54,9 @@ h1{
   font-size: 24px;
   margin-top: 5px;
 }
+
+#startButton{
+  color: black;
+  font-size: 25px;
+  margin-top: 10px;
+}
