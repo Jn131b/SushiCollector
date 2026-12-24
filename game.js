@@ -12,7 +12,7 @@ const sushiImages = [
   {img:"images/sushi4.png", points: 8},
   {img:"images/sushi5.png", points: 4},
   {img:"images/sushi6.png", points: 5},
-  {img:"images/sushi7.png",  points: 6},
+  {img:"images/sushi7.png", points: 6},
   {img:"images/sushi8.png", points: 7}
 ];
 const catchSound = new Audio("catch.mp3");
@@ -25,13 +25,13 @@ document.addEventListener("keydown", (e) => {
   const playerwidth = player.offsetWidth;
   if (e.key === "ArrowLeft" && playerX > 0)
     {   
-    playerX -= 20;
+    playerX -= 40;
     player.style.transform = "scaleX(1)";
     }
 
   if (e.key === "ArrowRight" && playerX < gamewidth - playerwidth)
     { 
-      playerX += 20;
+      playerX += 40;
       player.style.transform = "scaleX(-1)";
     }
 
